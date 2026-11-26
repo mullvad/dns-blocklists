@@ -3,7 +3,7 @@ $TTL 3600
 ;               klass   typ
 ;------------------------------------------------------------------------------
 @                       IN      SOA     rpz.mullvad.net.     support.mullvadvpn.net. (
-                                        1795076657    ; serial
+                                        1795693972    ; serial
                                         86400         ; refresh
                                         7200          ; retry
                                         2592000       ; expire
@@ -43453,7 +43453,6 @@ pangle.io IN CNAME .
 *.fls-cn.amazon-adsystem.com IN CNAME .
 *.fls-cn.amazon.cn IN CNAME .
 *.fls-cn.amazon.com IN CNAME .
-*.fls-eu.amazon-adsystem.com IN CNAME .
 *.fls-eu.amazon.ae IN CNAME .
 *.fls-eu.amazon.co.uk IN CNAME .
 *.fls-eu.amazon.com.be IN CNAME .
@@ -43470,12 +43469,10 @@ pangle.io IN CNAME .
 *.fls-eu.amazon.sa IN CNAME .
 *.fls-eu.amazon.se IN CNAME .
 *.fls-fe-opf.amazon.com IN CNAME .
-*.fls-fe.amazon-adsystem.com IN CNAME .
 *.fls-fe.amazon.co.jp IN CNAME .
 *.fls-fe.amazon.com.au IN CNAME .
 *.fls-fe.amazon.com IN CNAME .
 *.fls-fe.amazon.sg IN CNAME .
-*.fls-na.amazon-adsystem.com IN CNAME .
 *.fls-na.amazon.ca IN CNAME .
 *.fls-na.amazon.com.br IN CNAME .
 *.fls-na.amazon.com.mx IN CNAME .
@@ -43569,6 +43566,7 @@ pangle.io IN CNAME .
 *.sponsored-ads-eu.amazon.pl IN CNAME .
 *.sponsored-ads-eu.amazon.sa IN CNAME .
 *.sponsored-ads-eu.amazon.se IN CNAME .
+*.sponsored-ads-euc-1.amazon-adsystem.com IN CNAME .
 *.sponsored-ads-fe.amazon-adsystem.com IN CNAME .
 *.sponsored-ads-na.amazon-adsystem.com IN CNAME .
 *.sponsored-ads.amazon.ae IN CNAME .
@@ -43681,6 +43679,7 @@ pangle.io IN CNAME .
 *.prod-event-relay-sports-api.v.aaplimg.com IN CNAME .
 *.prod-event-relay-stocks-api.v.aaplimg.com IN CNAME .
 *.prod-event-relay-weather-api.v.aaplimg.com IN CNAME .
+*.prod-event-relay-web-api.v.aaplimg.com IN CNAME .
 *.prod-iwork-events.v.aaplimg.com IN CNAME .
 *.prod-news-notification-events.v.aaplimg.com IN CNAME .
 *.securemetrics.v.aaplimg.com IN CNAME .
@@ -44066,6 +44065,7 @@ pangle.io IN CNAME .
 *.et-info-lgsmartad-com.aws-prd.net IN CNAME .
 *.et-rdx2-lgtvsdp-com.aws-prd.net IN CNAME .
 *.eu7-info-lgsmartad-com.aws-prd.net IN CNAME .
+*.eu7-rdx2-lgtvsdp-com.aws-prd.net IN CNAME .
 *.fi-ad-lgsmartad-com.aws-prd.net IN CNAME .
 *.fi-info-lgsmartad-com.aws-prd.net IN CNAME .
 *.fi-rdx2-lgtvsdp-com.aws-prd.net IN CNAME .
@@ -44382,6 +44382,7 @@ pangle.io IN CNAME .
 *.alphonso.tv IN CNAME .
 *.lgads.tv IN CNAME .
 *.lgsmartad.com IN CNAME .
+*.opex-service-eu-allawna-e3dde.fr-w01.cngw.allawnos.com IN CNAME .
 *.classify-app-eu.allawnos.com IN CNAME .
 *.classify-app-in.allawnos.com IN CNAME .
 *.classify-app-sg.allawnos.com IN CNAME .
@@ -44716,6 +44717,7 @@ pangle.io IN CNAME .
 *.adxu-bigo-sg.heytapmobile.com IN CNAME .
 *.bdapi-ads-in.heytapmobile.com IN CNAME .
 *.bdapi-ads-sg.heytapmobile.com IN CNAME .
+*.browser-api-au.heytapmobile.com IN CNAME .
 *.browser-api-br.heytapmobile.com IN CNAME .
 *.browser-api-fr.heytapmobile.com IN CNAME .
 *.browser-api-gl.heytapmobile.com IN CNAME .
@@ -45186,11 +45188,6 @@ pangle.io IN CNAME .
 *.p19-ad-sg.ibyteimg.com IN CNAME .
 *.p19-ttam-sg.ibyteimg.com IN CNAME .
 *.p19-ttam-va.ibyteimg.com IN CNAME .
-*.log16-normal-alisg.tiktokv.com.kp45.ru IN CNAME .
-*.log22-normal-alisg.tiktokv.com.kp45.ru IN CNAME .
-*.mon16-normal-alisg.tiktokv.com.kp45.ru IN CNAME .
-*.rtlog16-normal-alisg.tiktokv.com.kp45.ru IN CNAME .
-*.rtlog22-normal-alisg.tiktokv.com.kp45.ru IN CNAME .
 *.log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com IN CNAME .
 *.log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com IN CNAME .
 *.tiktok-perf.mncdn.com IN CNAME .
@@ -46028,7 +46025,6 @@ pangle.io IN CNAME .
 *.co-vcode-od.vivoglobal.com IN CNAME .
 *.co-vcode-or.vivoglobal.com IN CNAME .
 *.de-gdpr-err-up.vivoglobal.com IN CNAME .
-*.de-gdpr-vcode-api.vivoglobal.com IN CNAME .
 *.err-up.vivoglobal.com IN CNAME .
 *.eu-album-api.vivoglobal.com IN CNAME .
 *.eu-api-stsdk.vivoglobal.com IN CNAME .
@@ -46037,7 +46033,6 @@ pangle.io IN CNAME .
 *.eu-domaincfg.vivoglobal.com IN CNAME .
 *.eu-errup.vivoglobal.com IN CNAME .
 *.eu-monitor-stsdk.vivoglobal.com IN CNAME .
-*.eu-nrt-stsdk.vivoglobal.com IN CNAME .
 *.eu-onrt-stsdk.vivoglobal.com IN CNAME .
 *.eu-ort-stsdk.vivoglobal.com IN CNAME .
 *.eu-p.vivoglobal.com IN CNAME .
@@ -46087,6 +46082,7 @@ pangle.io IN CNAME .
 *.in-os-config-appstore.vivoglobal.com IN CNAME .
 *.in-pnrt-stsdk.vivoglobal.com IN CNAME .
 *.in-prt-stsdk.vivoglobal.com IN CNAME .
+*.in-rt-stsdk.vivoglobal.com IN CNAME .
 *.in-third-appstore.vivoglobal.com IN CNAME .
 *.in-timesync.vivoglobal.com IN CNAME .
 *.in-vcode-api.vivoglobal.com IN CNAME .
@@ -46289,6 +46285,7 @@ pangle.io IN CNAME .
 *.noc-visio-telemetry.officeapps.live.com IN CNAME .
 *.pgtbr1-excel-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgtbr2-excel-telemetry-vip.officeapps.live.com IN CNAME .
+*.pgtca1-powerpoint-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgteu1-excel-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgteu1-powerpoint-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgteu1-word-telemetry-vip.officeapps.live.com IN CNAME .
@@ -46302,8 +46299,8 @@ pangle.io IN CNAME .
 *.pgteu4-powerpoint-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgteu4-word-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgteu5-excel-telemetry-vip.officeapps.live.com IN CNAME .
-*.pgteu5-powerpoint-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgteu5-word-telemetry-vip.officeapps.live.com IN CNAME .
+*.pgtmx1-excel-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgtus1-excel-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgtus1-powerpoint-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgtus1-word-telemetry-vip.officeapps.live.com IN CNAME .
@@ -46436,11 +46433,9 @@ pangle.io IN CNAME .
 *.s-ring-fallback.msedge.net IN CNAME .
 *.t-ring.msedge.net IN CNAME .
 *.t-ring-fallback.msedge.net IN CNAME .
-*.t-ring-fallback-s2.msedge.net IN CNAME .
 *.t-ring-fallbacks1.msedge.net IN CNAME .
 *.t-ring-s2.msedge.net IN CNAME .
 *.t-ring-trafficshield.msedge.net IN CNAME .
-*.t-s2-ring.msedge.net IN CNAME .
 *.win10-trt.msedge.net IN CNAME .
 *.metric.appex-rf.msn.com IN CNAME .
 *.c.ar.msn.com IN CNAME .
@@ -46451,6 +46446,7 @@ pangle.io IN CNAME .
 *.c.cl.msn.com IN CNAME .
 *.events.data.msn.cn IN CNAME .
 *.events.data.msn.com IN CNAME .
+*.events-sandbox.data.msn.cn IN CNAME .
 *.events-sandbox.data.msn.com IN CNAME .
 *.c.de.msn.com IN CNAME .
 *.c.dk.msn.com IN CNAME .
@@ -46522,11 +46518,11 @@ pangle.io IN CNAME .
 *.toolbar.msn.com IN CNAME .
 *.udc.msn.com IN CNAME .
 *.zmetrics.msn.com IN CNAME .
-*.adsyndication.msn.com.nsatc.net IN CNAME .
 *.diagnostics.office.com IN CNAME .
 *.diagnostics-eudb.office.com IN CNAME .
 *.measure.office.com IN CNAME .
 *.measure.office.net IN CNAME .
+*.identity.nel.measure.office.net.intern.schreinereistumpf.de IN CNAME .
 *.prod.editor.ads.trafficmanager.net IN CNAME .
 *.tracker.flightview.com.trafficmanager.net IN CNAME .
 *.events.data.trafficmanager.net IN CNAME .
@@ -46556,7 +46552,6 @@ pangle.io IN CNAME .
 *.ghochv3eng.trafficmanager.net IN CNAME .
 *.glance-analytics.trafficmanager.net IN CNAME .
 *.hk-tracker.trafficmanager.net IN CNAME .
-*.icmskillevents.trafficmanager.net IN CNAME .
 *.inference-location-livenet.trafficmanager.net IN CNAME .
 *.ir-tracking.trafficmanager.net IN CNAME .
 *.irreverselookuptm.trafficmanager.net IN CNAME .
@@ -46575,7 +46570,6 @@ pangle.io IN CNAME .
 *.telemetry-lcp.trafficmanager.net IN CNAME .
 *.tm-analytics-pr.trafficmanager.net IN CNAME .
 *.tm-enrollment-telemetry-datacore.trafficmanager.net IN CNAME .
-*.us-mesh-events-data-leafs.trafficmanager.net IN CNAME .
 *.vstelemetry.trafficmanager.net IN CNAME .
 *.watsoncab.trafficmanager.net IN CNAME .
 *.win-global-asimov-leafs-events-data.trafficmanager.net IN CNAME .
@@ -46591,7 +46585,6 @@ pangle.io IN CNAME .
 *.analytics-dev-lleap-events.servicebus.windows.net IN CNAME .
 *.analytics-dev-simpad-events.servicebus.windows.net IN CNAME .
 *.analyticsehnwe.servicebus.windows.net IN CNAME .
-*.analyticsiot-prod-mobileapps-ehn.servicebus.windows.net IN CNAME .
 *.citrixanalyticseh.servicebus.windows.net IN CNAME .
 *.citrixanalyticseh-alias.servicebus.windows.net IN CNAME .
 *.citrixanalyticseh2.servicebus.windows.net IN CNAME .
@@ -46654,6 +46647,7 @@ pangle.io IN CNAME .
 *.mistat.intl.xiaomi.com.ksyna.net IN CNAME .
 *.mistat.rus.xiaomi.com.ksyna.net IN CNAME .
 *.ad.intl.xiaomi.com.mgslb.com IN CNAME .
+*.mistat.xiaomi.com.mgslb.com IN CNAME .
 *.video.kts.g.mi.com IN CNAME .
 *.d.g.mi.com IN CNAME .
 *.migc.g.mi.com IN CNAME .
