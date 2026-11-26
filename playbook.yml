@@ -237,6 +237,16 @@
           loop_control:
             label: removing {{ item.1 }} from output/{{ item.0.name }}.txt
 
+        - name: Remove URLs which contain two consecutive dots
+          ansible.builtin.lineinfile:
+            path: output/{{ item.type }}.txt
+            regexp: '^.*\.\..*$'
+            state: absent
+            backup: false
+          loop: "{{ dns_blocklists_lists }}"
+          loop_control:
+            label: Remove consecutive dots from output/{{ item.type }}.txt
+
         - name: Return files in output/
           ansible.builtin.find:
             paths: output
