@@ -76,10 +76,6 @@ dns_blocklists_lists:
     type: adult
     content: "{{ lookup('ansible.builtin.file', 'files/adult') }}"
 
-  - name: hagezi-gambling-onlydomains
-    type: gambling
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/gambling-onlydomains.txt
-
   - name: hagezi-gambling
     type: gambling
     url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/gambling.txt
