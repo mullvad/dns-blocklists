@@ -54,7 +54,7 @@ dns_blocklists_lists:
 
   - name: hagezi-popupads-onlydomains
     type: adblock
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/popupads.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/popupads.txt
 
   - name: mullvad-ads-blocklist
     type: adblock
@@ -78,46 +78,46 @@ dns_blocklists_lists:
 
   - name: hagezi-gambling
     type: gambling
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/gambling.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/gambling.txt
   
   - name: firebog-easylist-privacy
     url: https://v.firebog.net/hosts/Easyprivacy.txt
     type: privacy
 
   - name: hagezi-tracker-amazon
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.amazon.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/native.amazon.txt
     type: privacy
 
   - name: hagezi-tracker-apple
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.apple.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/native.apple.txt
     type: privacy
 
   - name: hagezi-tracker-huawei
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.huawei.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/native.huawei.txt
     type: privacy
 
   - name: hagezi-tracker-windows
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.winoffice.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/native.winoffice.txt
     type: privacy
 
   - name: hagezi-tracker-tiktok-aggressive
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.tiktok.extended.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/native.tiktok.extended.txt
     type: privacy
   
   - name: hagezi-tracker-webos
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.lgwebos.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/native.lgwebos.txt
     type: privacy
 
   - name: hagezi-tracker-vivo
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.vivo.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/native.vivo.txt
     type: privacy
 
   - name: hagezi-tracker-oppo
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.oppo-realme.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/native.oppo-realme.txt
     type: privacy
 
   - name: hagezi-tracker-xiaomi
-    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.xiaomi.txt
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/native.xiaomi.txt
     type: privacy
   
   - name: mullvad-tracker-blocklist
