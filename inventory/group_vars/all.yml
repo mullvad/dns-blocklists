@@ -64,6 +64,10 @@ dns_blocklists_lists:
     type: adblock
     url: https://adguardteam.github.io/AdguardFilters/MobileFilter/sections/adservers.txt
 
+  - name: hagezi-fake-websites
+    type: adblock
+    url: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/fake.txt
+
   - name: oisd-nsfw
     url: https://nsfw.oisd.nl/rpz
     type: adult
