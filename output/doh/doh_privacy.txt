@@ -46624,6 +46624,10 @@ vaali-mcs-useast1a.byteoversea.com
 *.vaali-mcs-useast1a.byteoversea.com
 vaali-mcs-useast2a.byteoversea.com
 *.vaali-mcs-useast2a.byteoversea.com
+vmweb-sg.byteoversea.com
+*.vmweb-sg.byteoversea.com
+vmweb-va.byteoversea.com
+*.vmweb-va.byteoversea.com
 web-mon-useast2a.byteoversea.com
 *.web-mon-useast2a.byteoversea.com
 xlog.byteoversea.com
@@ -48162,6 +48166,8 @@ log-tiktok.byteoversea.net
 *.log-tiktok.byteoversea.net
 mcs-tiktok.byteoversea.net
 *.mcs-tiktok.byteoversea.net
+vmweb-sg.byteoversea.com.edgekey.net
+*.vmweb-sg.byteoversea.com.edgekey.net
 analytics.tiktok.com.edgekey.net
 *.analytics.tiktok.com.edgekey.net
 analytics-attribution-va.tiktok.com.edgekey.net
@@ -48390,6 +48396,10 @@ analytics16-normal-useast8.tiktokw.us.edgesuite.net
 *.analytics16-normal-useast8.tiktokw.us.edgesuite.net
 mcs.tiktokw.us.edgesuite.net
 *.mcs.tiktokw.us.edgesuite.net
+mon16-normal-useastred.tiktokv.eu.homeonair.net
+*.mon16-normal-useastred.tiktokv.eu.homeonair.net
+mcs16-normal-useastred.tiktokw.eu.homeonair.net
+*.mcs16-normal-useastred.tiktokw.eu.homeonair.net
 mcs.tiktok-row.net
 *.mcs.tiktok-row.net
 ad.tiktok.tv

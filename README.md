@@ -39,7 +39,6 @@ We currently use these advertising blocklists with our service:
 - hagezi-popupads-onlydomains: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/popupads.txt
 - mullvad-ads-blocklist: custom file
 - adguard-filters-mobile: https://adguardteam.github.io/AdguardFilters/MobileFilter/sections/adservers.txt
-- hagezi-fake-websites: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/fake.txt
 
 ### Trackers
 

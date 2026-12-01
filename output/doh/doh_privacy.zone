@@ -3,7 +3,7 @@ $TTL 3600
 ;               klass   typ
 ;------------------------------------------------------------------------------
 @                       IN      SOA     rpz.mullvad.net.     support.mullvadvpn.net. (
-                                        1796025471    ; serial
+                                        1796121095    ; serial
                                         86400         ; refresh
                                         7200          ; retry
                                         2592000       ; expire
@@ -46636,6 +46636,10 @@ vaali-mcs-useast1a.byteoversea.com IN CNAME .
 *.vaali-mcs-useast1a.byteoversea.com IN CNAME .
 vaali-mcs-useast2a.byteoversea.com IN CNAME .
 *.vaali-mcs-useast2a.byteoversea.com IN CNAME .
+vmweb-sg.byteoversea.com IN CNAME .
+*.vmweb-sg.byteoversea.com IN CNAME .
+vmweb-va.byteoversea.com IN CNAME .
+*.vmweb-va.byteoversea.com IN CNAME .
 web-mon-useast2a.byteoversea.com IN CNAME .
 *.web-mon-useast2a.byteoversea.com IN CNAME .
 xlog.byteoversea.com IN CNAME .
@@ -48174,6 +48178,8 @@ log-tiktok.byteoversea.net IN CNAME .
 *.log-tiktok.byteoversea.net IN CNAME .
 mcs-tiktok.byteoversea.net IN CNAME .
 *.mcs-tiktok.byteoversea.net IN CNAME .
+vmweb-sg.byteoversea.com.edgekey.net IN CNAME .
+*.vmweb-sg.byteoversea.com.edgekey.net IN CNAME .
 analytics.tiktok.com.edgekey.net IN CNAME .
 *.analytics.tiktok.com.edgekey.net IN CNAME .
 analytics-attribution-va.tiktok.com.edgekey.net IN CNAME .
@@ -48402,6 +48408,10 @@ analytics16-normal-useast8.tiktokw.us.edgesuite.net IN CNAME .
 *.analytics16-normal-useast8.tiktokw.us.edgesuite.net IN CNAME .
 mcs.tiktokw.us.edgesuite.net IN CNAME .
 *.mcs.tiktokw.us.edgesuite.net IN CNAME .
+mon16-normal-useastred.tiktokv.eu.homeonair.net IN CNAME .
+*.mon16-normal-useastred.tiktokv.eu.homeonair.net IN CNAME .
+mcs16-normal-useastred.tiktokw.eu.homeonair.net IN CNAME .
+*.mcs16-normal-useastred.tiktokw.eu.homeonair.net IN CNAME .
 mcs.tiktok-row.net IN CNAME .
 *.mcs.tiktok-row.net IN CNAME .
 ad.tiktok.tv IN CNAME .
