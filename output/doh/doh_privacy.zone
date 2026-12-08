@@ -3,7 +3,7 @@ $TTL 3600
 ;               klass   typ
 ;------------------------------------------------------------------------------
 @                       IN      SOA     rpz.mullvad.net.     support.mullvadvpn.net. (
-                                        1796635695    ; serial
+                                        1796713177    ; serial
                                         86400         ; refresh
                                         7200          ; retry
                                         2592000       ; expire
@@ -45486,36 +45486,6 @@ classify-app-us.allawnos.com IN CNAME .
 *.classify-app-us.allawnos.com IN CNAME .
 opex-service-eu-allawna-e3dde.fr-w01.cngw.allawnos.com IN CNAME .
 *.opex-service-eu-allawna-e3dde.fr-w01.cngw.allawnos.com IN CNAME .
-conn-service-eu-03.allawnos.com IN CNAME .
-*.conn-service-eu-03.allawnos.com IN CNAME .
-conn-service-eu-04.allawnos.com IN CNAME .
-*.conn-service-eu-04.allawnos.com IN CNAME .
-conn-service-eu-05.allawnos.com IN CNAME .
-*.conn-service-eu-05.allawnos.com IN CNAME .
-conn-service-eu-07.allawnos.com IN CNAME .
-*.conn-service-eu-07.allawnos.com IN CNAME .
-conn-service-eu-08.allawnos.com IN CNAME .
-*.conn-service-eu-08.allawnos.com IN CNAME .
-conn-service-in-03.allawnos.com IN CNAME .
-*.conn-service-in-03.allawnos.com IN CNAME .
-conn-service-in-04.allawnos.com IN CNAME .
-*.conn-service-in-04.allawnos.com IN CNAME .
-conn-service-in-05.allawnos.com IN CNAME .
-*.conn-service-in-05.allawnos.com IN CNAME .
-conn-service-in-07.allawnos.com IN CNAME .
-*.conn-service-in-07.allawnos.com IN CNAME .
-conn-service-in-08.allawnos.com IN CNAME .
-*.conn-service-in-08.allawnos.com IN CNAME .
-conn-service-us-03.allawnos.com IN CNAME .
-*.conn-service-us-03.allawnos.com IN CNAME .
-conn-service-us-04.allawnos.com IN CNAME .
-*.conn-service-us-04.allawnos.com IN CNAME .
-conn-service-us-05.allawnos.com IN CNAME .
-*.conn-service-us-05.allawnos.com IN CNAME .
-conn-service-us-07.allawnos.com IN CNAME .
-*.conn-service-us-07.allawnos.com IN CNAME .
-conn-service-us-08.allawnos.com IN CNAME .
-*.conn-service-us-08.allawnos.com IN CNAME .
 cota-service-sg.allawnos.com IN CNAME .
 *.cota-service-sg.allawnos.com IN CNAME .
 crypto-dsf-fr.allawnos.com IN CNAME .
@@ -45640,18 +45610,6 @@ zen-core-sg.allawnos.com IN CNAME .
 *.zen-core-sg.allawnos.com IN CNAME .
 zen-core-us.allawnos.com IN CNAME .
 *.zen-core-us.allawnos.com IN CNAME .
-conn-service-cn-03.allawntech.com IN CNAME .
-*.conn-service-cn-03.allawntech.com IN CNAME .
-conn-service-cn-04.allawntech.com IN CNAME .
-*.conn-service-cn-04.allawntech.com IN CNAME .
-conn-service-cn-05.allawntech.com IN CNAME .
-*.conn-service-cn-05.allawntech.com IN CNAME .
-conn-service-cn-07.allawntech.com IN CNAME .
-*.conn-service-cn-07.allawntech.com IN CNAME .
-conn-service-cn-08.allawntech.com IN CNAME .
-*.conn-service-cn-08.allawntech.com IN CNAME .
-conn-service-gl-01.allawntech.com IN CNAME .
-*.conn-service-gl-01.allawntech.com IN CNAME .
 smartcard.apps.coloros.com IN CNAME .
 *.smartcard.apps.coloros.com IN CNAME .
 smartcardf.apps.coloros.com IN CNAME .
