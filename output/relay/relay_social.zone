@@ -3,7 +3,7 @@ $TTL 3600
 ;               klass   typ
 ;------------------------------------------------------------------------------
 @                       IN      SOA     rpz.mullvad.net.     support.mullvadvpn.net. (
-                                        1796979400    ; serial
+                                        1796990665    ; serial
                                         86400         ; refresh
                                         7200          ; retry
                                         2592000       ; expire
@@ -13195,7 +13195,6 @@ dns1.asia-southeast1-gcp.api.sc-gw.com IN CNAME .
 imap.aws.api.sc-gw.com IN CNAME .
 jenkins.eu-west1-aws.duplex.sc-gw.com IN CNAME .
 s3.eu-west1-aws.api.sc-gw.com IN CNAME .
-net IN CNAME .
 chat.instagram.fsin10-1.fna.fbcdn.net IN CNAME .
 hub.instagram.fagc1-2.fna.fbcdn.net IN CNAME .
 instagram.fsdu17-1.fna.fbcdn.net IN CNAME .

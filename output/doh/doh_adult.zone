@@ -3,7 +3,7 @@ $TTL 3600
 ;               klass   typ
 ;------------------------------------------------------------------------------
 @                       IN      SOA     rpz.mullvad.net.     support.mullvadvpn.net. (
-                                        1796979375    ; serial
+                                        1796990641    ; serial
                                         86400         ; refresh
                                         7200          ; retry
                                         2592000       ; expire
@@ -90524,6 +90524,8 @@ arizonacomms.com IN CNAME .
 *.arizonacomms.com IN CNAME .
 arizonafantasyclub.com IN CNAME .
 *.arizonafantasyclub.com IN CNAME .
+arizonahomestay.com IN CNAME .
+*.arizonahomestay.com IN CNAME .
 arizonamilitia.com IN CNAME .
 *.arizonamilitia.com IN CNAME .
 arizonanx.com IN CNAME .
@@ -100966,6 +100968,8 @@ auto-apko.cz IN CNAME .
 *.auto-apko.cz IN CNAME .
 auto-candy.com IN CNAME .
 *.auto-candy.com IN CNAME .
+auto-opto.com IN CNAME .
+*.auto-opto.com IN CNAME .
 auto-repair.xyz IN CNAME .
 *.auto-repair.xyz IN CNAME .
 auto-viva.com IN CNAME .
@@ -110500,6 +110504,8 @@ bananocams.com IN CNAME .
 *.bananocams.com IN CNAME .
 bananot.net IN CNAME .
 *.bananot.net IN CNAME .
+banaquan.com IN CNAME .
+*.banaquan.com IN CNAME .
 banat60.blogspot.com IN CNAME .
 *.banat60.blogspot.com IN CNAME .
 banbanb.blogism.jp IN CNAME .
@@ -199240,6 +199246,8 @@ crownn.cn IN CNAME .
 *.crownn.cn IN CNAME .
 crownpointpediatrics.com IN CNAME .
 *.crownpointpediatrics.com IN CNAME .
+crownsuzuki.com IN CNAME .
+*.crownsuzuki.com IN CNAME .
 crowntoto.lol IN CNAME .
 *.crowntoto.lol IN CNAME .
 crowtube.com IN CNAME .
@@ -212362,6 +212370,8 @@ dcchick1-lifepost.blogspot.com IN CNAME .
 *.dcchick1-lifepost.blogspot.com IN CNAME .
 dcddt.com IN CNAME .
 *.dcddt.com IN CNAME .
+dcdweb.com IN CNAME .
+*.dcdweb.com IN CNAME .
 dcdwjy.com IN CNAME .
 *.dcdwjy.com IN CNAME .
 dcdxw.com IN CNAME .
@@ -298044,6 +298054,8 @@ fuckmaza2.com IN CNAME .
 *.fuckmaza2.com IN CNAME .
 fuckmazas.casa IN CNAME .
 *.fuckmazas.casa IN CNAME .
+fuckmazas.hair IN CNAME .
+*.fuckmazas.hair IN CNAME .
 fuckmazas.sbs IN CNAME .
 *.fuckmazas.sbs IN CNAME .
 fuckme-please.blogspot.com IN CNAME .
@@ -357736,6 +357748,8 @@ heshesex.com IN CNAME .
 *.heshesex.com IN CNAME .
 heshevideos.com IN CNAME .
 *.heshevideos.com IN CNAME .
+heshunzn.top IN CNAME .
+*.heshunzn.top IN CNAME .
 hesihuiju.com IN CNAME .
 *.hesihuiju.com IN CNAME .
 hesisd.cn IN CNAME .
@@ -482608,6 +482622,8 @@ marwadisexvideos.com IN CNAME .
 *.marwadisexvideos.com IN CNAME .
 marwadisexy.com IN CNAME .
 *.marwadisexy.com IN CNAME .
+marwan-boustany.com IN CNAME .
+*.marwan-boustany.com IN CNAME .
 marxiu.com IN CNAME .
 *.marxiu.com IN CNAME .
 marxxxmodels.com IN CNAME .
@@ -529978,6 +529994,8 @@ neesanstoys.theydirty.com IN CNAME .
 *.neesanstoys.theydirty.com IN CNAME .
 neesehoneydipxxx.com IN CNAME .
 *.neesehoneydipxxx.com IN CNAME .
+neetags.com IN CNAME .
+*.neetags.com IN CNAME .
 nefesnefese10.com IN CNAME .
 *.nefesnefese10.com IN CNAME .
 nefesnefese17.com IN CNAME .
@@ -534624,6 +534642,8 @@ nightclub.nl IN CNAME .
 *.nightclub.nl IN CNAME .
 nightclubaus.com IN CNAME .
 *.nightclubaus.com IN CNAME .
+nightclubdiva.com IN CNAME .
+*.nightclubdiva.com IN CNAME .
 nightclubs.at IN CNAME .
 *.nightclubs.at IN CNAME .
 nightclubvod.com IN CNAME .
@@ -562260,6 +562280,8 @@ pbsssm.com IN CNAME .
 *.pbsssm.com IN CNAME .
 pbtb.cn IN CNAME .
 *.pbtb.cn IN CNAME .
+pbtower.com IN CNAME .
+*.pbtower.com IN CNAME .
 pbtuujt.cc IN CNAME .
 *.pbtuujt.cc IN CNAME .
 pbw499.sbs IN CNAME .
@@ -621262,6 +621284,8 @@ powerke.com IN CNAME .
 *.powerke.com IN CNAME .
 powermatures.com IN CNAME .
 *.powermatures.com IN CNAME .
+powermemoryformula.com IN CNAME .
+*.powermemoryformula.com IN CNAME .
 powermen.com IN CNAME .
 *.powermen.com IN CNAME .
 powermuscles.org IN CNAME .
@@ -666614,6 +666638,8 @@ schwulesexkontakte.de IN CNAME .
 *.schwulesexkontakte.de IN CNAME .
 schwuz.blogspot.com IN CNAME .
 *.schwuz.blogspot.com IN CNAME .
+schysjqy.com IN CNAME .
+*.schysjqy.com IN CNAME .
 schzp.com IN CNAME .
 *.schzp.com IN CNAME .
 sci-fi-erotica.com IN CNAME .
@@ -888506,6 +888532,8 @@ zuperahez.icu IN CNAME .
 *.zuperahez.icu IN CNAME .
 zupmj.com IN CNAME .
 *.zupmj.com IN CNAME .
+zuprinco.com IN CNAME .
+*.zuprinco.com IN CNAME .
 zupwaglv.cn IN CNAME .
 *.zupwaglv.cn IN CNAME .
 zuqitunireli.blogspot.com IN CNAME .

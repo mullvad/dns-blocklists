@@ -3,7 +3,7 @@ $TTL 3600
 ;               klass   typ
 ;------------------------------------------------------------------------------
 @                       IN      SOA     rpz.mullvad.net.     support.mullvadvpn.net. (
-                                        1796979385    ; serial
+                                        1796990650    ; serial
                                         86400         ; refresh
                                         7200          ; retry
                                         2592000       ; expire
@@ -389360,6 +389360,8 @@ ifxijbhztrtvp.site IN CNAME .
 *.ifxijbhztrtvp.site IN CNAME .
 ifyltudcapmti.online IN CNAME .
 *.ifyltudcapmti.online IN CNAME .
+ig.kthb.app IN CNAME .
+*.ig.kthb.app IN CNAME .
 igaifhilhbjmt.site IN CNAME .
 *.igaifhilhbjmt.site IN CNAME .
 igaming-service.io IN CNAME .
