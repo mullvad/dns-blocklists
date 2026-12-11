@@ -3,7 +3,7 @@ $TTL 3600
 ;               klass   typ
 ;------------------------------------------------------------------------------
 @                       IN      SOA     rpz.mullvad.net.     support.mullvadvpn.net. (
-                                        1796884942    ; serial
+                                        1796979358    ; serial
                                         86400         ; refresh
                                         7200          ; retry
                                         2592000       ; expire
@@ -44200,8 +44200,6 @@ xp.apple.com IN CNAME .
 *.xp.apple.com IN CNAME .
 xp-cdn.apple.com IN CNAME .
 *.xp-cdn.apple.com IN CNAME .
-applemediaservices.com IN CNAME .
-*.applemediaservices.com IN CNAME .
 cstat.cdn-apple.com IN CNAME .
 *.cstat.cdn-apple.com IN CNAME .
 acfeedbackws.icloud.com IN CNAME .
