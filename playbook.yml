@@ -260,7 +260,7 @@
 
         - name: Copy files found in output to relay directory
           ansible.builtin.copy:
-            src: "{{ item.0.path }}"
+            src: "{{ item.path }}"
             dest: output/relay/relay_{{ item.path | ansible.builtin.basename }}
           loop: "{{ _find_output.files }}"
           loop_control:
