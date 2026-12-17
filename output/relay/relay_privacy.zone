@@ -3,7 +3,7 @@ $TTL 3600
 ;               klass   typ
 ;------------------------------------------------------------------------------
 @                       IN      SOA     rpz.mullvad.net.     support.mullvadvpn.net. (
-                                        1797402467    ; serial
+                                        1797491059    ; serial
                                         86400         ; refresh
                                         7200          ; retry
                                         2592000       ; expire
