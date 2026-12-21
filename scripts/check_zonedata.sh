@@ -10,7 +10,7 @@ then
 fi
 
 echo "[#] Checking hostlists.."
-for hostlist in ../output/{doh,relay}/*.txt
+for hostlist in ../output/relay/*.txt
   do
     echo "[#] $hostlist"
     temp_filename=$(basename "$hostlist")
@@ -35,7 +35,7 @@ EOF
 
 echo ""
 echo "[#] Checking zonefiles.."
-for zonefile in ../output/{doh,relay}/*.zone
+for zonefile in ../output/relay/*.zone
   do
     echo "[#] $zonefile"
     named-checkzone $(basename --suffix=.zone $zonefile) $zonefile
