@@ -3,7 +3,7 @@ $TTL 3600
 ;               klass   typ
 ;------------------------------------------------------------------------------
 @                       IN      SOA     rpz.mullvad.net.     support.mullvadvpn.net. (
-                                        1797833225    ; serial
+                                        1797922539    ; serial
                                         86400         ; refresh
                                         7200          ; retry
                                         2592000       ; expire
@@ -4875,6 +4875,7 @@ alapita.openapp.link IN CNAME .
 al.autohome.com.cn IN CNAME .
 albanychicago.advancedtech.com IN CNAME .
 alb.reddit.com IN CNAME .
+alchemyjewels.com IN CNAME .
 ald.aldautomotive.be IN CNAME .
 alereinc.actonservice.com IN CNAME .
 aleroninc.actonservice.com IN CNAME .
@@ -5642,6 +5643,7 @@ analytics.unive.nl IN CNAME .
 analytics.upress.io IN CNAME .
 analytics.uwindsor.ca IN CNAME .
 analytics.uxmetrics.com IN CNAME .
+analytics-v2.eip.telegraph.co.uk IN CNAME .
 analytics.valheimgamer.com IN CNAME .
 analytics.valiuz.com IN CNAME .
 analytics.vanillaforums.com IN CNAME .
@@ -5832,6 +5834,7 @@ apcinfo.motorolasolutions.com IN CNAME .
 apcinfo.vertexstandard.com IN CNAME .
 apeagle.io IN CNAME .
 apenterprise.io IN CNAME .
+apeorganics.com IN CNAME .
 a.perfumesclub.com IN CNAME .
 a.perfumesclub.co.uk IN CNAME .
 a.perfumesclub.fr IN CNAME .
@@ -7567,6 +7570,7 @@ b.escardio.org IN CNAME .
 be.slowmographer.co IN CNAME .
 bestboundary.com IN CNAME .
 bestbuy.actonservice.com IN CNAME .
+bestcaradvice.com IN CNAME .
 bestclimbers.net IN CNAME .
 bestcoffeemachine.net IN CNAME .
 bestill.help.no IN CNAME .
@@ -7643,6 +7647,7 @@ bigdata.clarin.com IN CNAME .
 bigfishapparel.com IN CNAME .
 biggerbling.com IN CNAME .
 bighornbasin.net IN CNAME .
+bigpawdesigns.com IN CNAME .
 bigpicframing.com IN CNAME .
 bigwetbrush.com IN CNAME .
 bigworldfashion.com IN CNAME .
@@ -8134,6 +8139,7 @@ brotherslocket.com IN CNAME .
 brownboxgroup.com IN CNAME .
 browndogmanor.com IN CNAME .
 brownmouse.net IN CNAME .
+browsecasts.com IN CNAME .
 browser.covatic.io IN CNAME .
 browserguides.net IN CNAME .
 browser.pipe.aria.microsoft.com IN CNAME .
@@ -9921,6 +9927,7 @@ cruntn.receno.com IN CNAME .
 crvayw.kagunosato.com IN CNAME .
 crwdcntrl.net IN CNAME .
 cryo.socialblade.com IN CNAME .
+cryptcal.com IN CNAME .
 crypticgenius.com IN CNAME .
 crypto.egghead.link IN CNAME .
 crystalboulevard.com IN CNAME .
@@ -10045,6 +10052,7 @@ culture.intermedes.com IN CNAME .
 culture.pandasuite.io IN CNAME .
 cumbersomecarpenter.com IN CNAME .
 c.uniten.io IN CNAME .
+cuppadoodle.com IN CNAME .
 cups.republicoftea.com IN CNAME .
 curated.fieldtest.cc IN CNAME .
 curatedtea.com IN CNAME .
@@ -10388,6 +10396,7 @@ d-app.progressive.com IN CNAME .
 da.rabobank.nl IN CNAME .
 darkartsyoga.com IN CNAME .
 darklinear.net IN CNAME .
+darkmeteor.com IN CNAME .
 darngavel.com IN CNAME .
 dart.onjoyri.de IN CNAME .
 dashboardbntest.branchcustom.xyz IN CNAME .
@@ -11138,6 +11147,7 @@ delete-me.branchcustom.xyz IN CNAME .
 deleteme.intuit.com IN CNAME .
 delicatecascade.com IN CNAME .
 deliciousducks.com IN CNAME .
+deliciousrev.com IN CNAME .
 delikoko.openapp.link IN CNAME .
 delivery.email-pepipost.branch.rocks IN CNAME .
 delivery.lululemon.com IN CNAME .
@@ -11178,6 +11188,7 @@ dessertwhiskey.com IN CNAME .
 desuscripcion.phg.palladiumhotelgroup.com IN CNAME .
 detailedgovernment.com IN CNAME .
 detailedkitten.com IN CNAME .
+detailmgr.com IN CNAME .
 details.pella.com IN CNAME .
 detectdinner.com IN CNAME .
 detectdiscovery.com IN CNAME .
@@ -11831,6 +11842,7 @@ dqsfil.pikolinos.com IN CNAME .
 dr6vcclmzwk74.cloudfront.net IN CNAME .
 dragcal.com IN CNAME .
 dragonbats.com IN CNAME .
+dragonlace.net IN CNAME .
 dragontamer.net IN CNAME .
 drainpaste.com IN CNAME .
 dramajib.com IN CNAME .
@@ -35029,6 +35041,7 @@ stats.multiplelenses.com IN CNAME .
 stats.multiply.cloud IN CNAME .
 stats.musicuniverse.education IN CNAME .
 stats.myherocard.com IN CNAME .
+stats.myibtimes.com IN CNAME .
 stats.napaconnect.ca IN CNAME .
 stats.navedislam.com IN CNAME .
 stats.nddmed.com IN CNAME .
